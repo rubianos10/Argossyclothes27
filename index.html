@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Argosy Clothes | Camisetas Streetwear en Colombia</title>
+<meta name="description" content="Argosy Clothes: marca colombiana de camisetas streetwear. Colección Stardust Effect y Arcanos Tarot. Pide por WhatsApp y paga por Nequi.">
+<meta name="theme-color" content="#0a0a0a">
+<link rel="icon" href="logo.jpg">
+<style>
+:root{--red:#d90000;--red2:#ff2a2a;--bg:#0a0a0a;--card:#141414;--line:#242424;--gray:#9a9a9a}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Helvetica Neue',Arial,sans-serif;background:var(--bg);color:#f5f5f5;line-height:1.5}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+.bar{background:var(--red);text-align:center;font-size:.72rem;letter-spacing:2px;text-transform:uppercase;padding:8px 10px;font-weight:700}
+header{position:sticky;top:0;z-index:50;background:rgba(10,10,10,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:64px;padding:0 24px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:900;letter-spacing:4px}
+.brand img{width:36px;height:36px;border-radius:50%}
+nav ul{display:flex;gap:28px;list-style:none;font-size:.78rem;text-transform:uppercase;letter-spacing:2px}
+nav a:hover{color:var(--red2)}
+#burger{display:none;background:none;border:0;color:#fff;font-size:1.7rem}
+.hero{height:86vh;min-height:480px;display:flex;align-items:flex-end;background:linear-gradient(0deg,rgba(10,10,10,.95) 8%,rgba(10,10,10,.1) 65%),url(duo.jpg) center/cover}
+.hero div{padding:0 24px 56px;max-width:1300px;margin:auto;width:100%}
+.hero h1{font-size:clamp(3.2rem,13vw,9rem);line-height:.9;letter-spacing:-3px;text-transform:uppercase;font-weight:900}
+.hero h1 span{color:var(--red)}
+.hero p{margin:14px 0 22px;color:#ddd;max-width:440px}
+.btn{display:inline-block;background:var(--red);color:#fff;border:2px solid var(--red);padding:13px 28px;font-weight:700;text-transform:uppercase;letter-spacing:1.5px;font-size:.8rem;transition:.2s;text-align:center}
+.btn:hover{background:transparent}
+.btn.o{background:transparent;border-color:#fff}
+.btn.o:hover{background:#fff;color:#000}
+section{padding:70px 24px}
+.in{max-width:1300px;margin:auto}
+.head{margin-bottom:28px}
+h2{font-size:clamp(1.8rem,5vw,3rem);text-transform:uppercase;font-weight:900;letter-spacing:-1px;line-height:1}
+h2 span{color:var(--red)}
+.tag{display:block;color:var(--red2);font-size:.75rem;letter-spacing:3px;text-transform:uppercase;margin-bottom:8px}
+.sub{color:var(--gray);font-size:.92rem;margin-top:8px;max-width:560px}
+.pg{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.p{background:none;border:0;color:inherit;text-align:left}
+.p .im{aspect-ratio:3/4;overflow:hidden;background:var(--card)}
+.p img{width:100%;height:100%;object-fit:cover;transition:.5s}
+.p:hover img{transform:scale(1.05)}
+.p h3{margin-top:12px;font-size:.95rem;letter-spacing:1.5px;text-transform:uppercase}
+.p small{color:var(--gray);font-size:.8rem}
+.old{background:#0f0f0f}
+.comfort{background:var(--red);text-align:center}
+.comfort p{max-width:680px;margin:12px auto 0;font-size:1.1rem}
+.comfort h2 span{color:#000}
+.pay{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.box{background:var(--card);border:1px solid var(--line);padding:28px}
+.box h3{text-transform:uppercase;margin-bottom:10px;color:var(--red2)}
+.num{font-size:2rem;font-weight:900;letter-spacing:2px;margin:10px 0}
+ol{padding-left:20px;color:#ccc}
+.soc{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin-top:20px}
+footer{border-top:1px solid var(--line);padding:30px 0;text-align:center;color:var(--gray);font-size:.85rem}
+.wa{position:fixed;right:18px;bottom:18px;z-index:60;background:#25d366;color:#fff;width:58px;height:58px;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 16px rgba(0,0,0,.5);font-weight:900;font-size:.8rem}
+#m{position:fixed;inset:0;z-index:100;background:rgba(0,0,0,.92);display:none;overflow:auto;padding:16px}
+#m.on{display:block}
+.mb{max-width:980px;margin:24px auto;display:grid;grid-template-columns:1.1fr 1fr;gap:28px;background:var(--card);border:1px solid var(--line);position:relative}
+.gl{background:#000;position:relative}
+.gl>img{width:100%;aspect-ratio:3/4;object-fit:contain;touch-action:pan-y;-webkit-user-drag:none;user-select:none}
+.ar{position:absolute;top:42%;background:rgba(0,0,0,.65);color:#fff;border:0;width:42px;height:42px;font-size:1.4rem}
+#pv{left:8px}#nx{right:8px}
+.th{display:flex;gap:6px;padding:8px;overflow-x:auto}
+.th img{width:54px;height:68px;object-fit:cover;opacity:.5;cursor:pointer;border:1px solid transparent;flex:none}
+.th img.a{opacity:1;border-color:var(--red)}
+.inf{padding:36px 28px 28px 0;display:flex;flex-direction:column;justify-content:center;gap:6px}
+.inf h2{font-size:2rem}
+.price{font-size:2.1rem;font-weight:900;margin:12px 0}
+.inf small{color:var(--gray);display:block;margin-top:12px}
+#x{position:absolute;top:6px;right:12px;z-index:3;background:rgba(0,0,0,.5);border:0;color:#fff;font-size:2rem;width:40px;height:40px;line-height:1}
+@media(max-width:760px){
+#burger{display:block}
+nav ul{display:none;position:absolute;top:64px;left:0;right:0;background:#0a0a0a;flex-direction:column;padding:20px;gap:16px;border-bottom:1px solid var(--line)}
+nav ul.open{display:flex}
+section{padding:50px 16px}
+.pg{grid-template-columns:repeat(2,1fr);gap:10px}
+.pay,.mb{grid-template-columns:1fr}
+.mb{gap:0;margin:40px auto 16px}
+.inf{padding:20px 20px 26px}
+}
+</style>
+</head>
+<body>
+<div class="bar">Pedidos por WhatsApp · Pago por Nequi</div>
+<header><div class="nav">
+<a href="#inicio" class="brand"><img src="logo.jpg" alt="Logo Argosy"> ARGOSY</a>
+<nav><button id="burger" aria-label="Menú">&#9776;</button>
+<ul id="menu">
+<li><a href="#nueva">Nueva colección</a></li>
+<li><a href="#anterior">Colección anterior</a></li>
+<li><a href="#pagos">Cómo comprar</a></li>
+<li><a href="#contacto">Contacto</a></li>
+</ul></nav></div></header>
+
+<main>
+<section class="hero" id="inicio" style="padding:0"><div>
+<h1>Argosy<br><span>Clothes</span></h1>
+<p>Camisetas con actitud para quienes no siguen la corriente. Diseños propios, estilo urbano y comodidad real.</p>
+<a class="btn" href="#nueva">Ver colección</a>
+</div></section>
+
+<section id="nueva"><div class="in">
+<div class="head"><span class="tag">Colección 02 · Nueva</span><h2>Stardust <span>Effect</span></h2>
+<p class="sub">Inspirada en las estrellas cósmicas y el efecto mariposa: una pequeña chispa puede cambiarlo todo. Toca una camiseta para ver más fotos y el precio.</p></div>
+<div class="pg" id="g2"></div>
+</div></section>
+
+<section class="old" id="anterior"><div class="in">
+<div class="head"><span class="tag">Colección 01 · Tarot</span><h2>Arcanos <span>Argosy</span></h2>
+<p class="sub">Nuestra primera colección: cartas de tarot reinterpretadas en estilo streetwear.</p></div>
+<div class="pg" id="g1"></div>
+</div></section>
+
+<section class="comfort"><div class="in">
+<h2>Comodidad que <span>se siente</span></h2>
+<p>Tela suave, corte cómodo y estampados que resisten el día a día. Estilo para lucir, comodidad para vivir.</p>
+</div></section>
+
+<section id="pagos"><div class="in">
+<div class="head"><h2>Cómo <span>comprar</span></h2></div>
+<div class="pay">
+<div class="box"><h3>Pago digital · Nequi</h3>
+<p>Realiza tu pago únicamente a este número:</p>
+<div class="num">302 647 2008</div>
+<button class="btn" id="copy">Copiar número</button>
+<p style="margin-top:14px;color:var(--gray);font-size:.85rem">Aceptamos solo Nequi. Envía el comprobante por WhatsApp.</p></div>
+<div class="box"><h3>Pasos</h3><ol>
+<li>Toca tu camiseta y mira el precio.</li>
+<li>Pulsa "Pedir por WhatsApp" y dinos tu talla.</li>
+<li>Paga por Nequi al 302 647 2008.</li>
+<li>Envíanos el comprobante y coordinamos tu envío.</li></ol></div>
+</div></div></section>
+
+<section id="contacto" style="background:var(--card);text-align:center"><div class="in">
+<h2>Habla con <span>nosotros</span></h2>
+<p class="sub" style="margin:8px auto 0">Pedidos, tallas y precios por WhatsApp o escríbenos en redes.</p>
+<div class="soc">
+<a class="btn" href="https://wa.me/573026472008?text=Hola%20Argosy%2C%20quiero%20m%C3%A1s%20informaci%C3%B3n" target="_blank" rel="noopener">WhatsApp 302 647 2008</a>
+<a class="btn o" href="https://www.instagram.com/argosyclothes" target="_blank" rel="noopener">Instagram @argosyclothes</a>
+<a class="btn o" href="https://www.tiktok.com/@argosyclothes" target="_blank" rel="noopener">TikTok @argosyclothes</a>
+</div></div></section>
+</main>
+
+<footer>© 2025 Argosy Clothes · Streetwear juvenil · Colombia</footer>
+<a class="wa" href="https://wa.me/573026472008" target="_blank" rel="noopener" aria-label="WhatsApp">WA</a>
+
+<div id="m"><div class="mb">
+<button id="x" aria-label="Cerrar">&times;</button>
+<div class="gl"><img id="mi" alt=""><button class="ar" id="pv" aria-label="Anterior">&#8249;</button><button class="ar" id="nx" aria-label="Siguiente">&#8250;</button><div class="th" id="th"></div></div>
+<div class="inf"><span class="tag" id="mc"></span><h2 id="mn"></h2><p class="sub" id="md"></p><div class="price" id="mp"></div>
+<a class="btn" id="mw" target="_blank" rel="noopener">Pedir por WhatsApp</a>
+<small>Pregunta por tallas por WhatsApp. Pago por Nequi: 302 647 2008.</small></div>
+</div></div>
+
+<script>
+var P=[
+{n:'Not Every Star',c:'Roja',k:2,p:80000,d:'“Belong to the Sky”',i:['t-nes-back.jpg','t-nes-front.jpg','star-back.jpg','star-front.jpg','model-red.jpg']},
+{n:'Butterfly Effect',c:'Negra',k:2,p:80000,d:'Atractor de Lorenz en rojo',i:['butterfly-back.jpg','t-bf-front.jpg','bf-crop.jpg','butterfly-street.jpg','butterfly-text.jpg']},
+{n:'Cosmic Spuls',c:'Blanca',k:2,p:80000,d:'Estrellas y polvo cósmico',i:['t-cs-back.jpg','t-cs-front.jpg','cs-close.jpg','argosy-blue.jpg','cosmic-back.jpg','model-white.jpg']},
+{n:'The World',c:'Negra',k:1,p:70000,d:'“The Cycle ends with Me”',i:['the-world.jpg','t-tarot-back.jpg','t-tarot-front.jpg','tarot-close.jpg','argosy-graffiti.jpg']},
+{n:'Solis Via',c:'Gris',k:1,p:70000,d:'El Ermitaño',i:['solis-via.jpg']},
+{n:'Iluminare',c:'Blanca',k:1,p:70000,d:'“Shine without permission”',i:['iluminare.jpg']}];
+var $=function(i){return document.getElementById(i)},cur=0,pos=0;
+P.forEach(function(p,j){$(p.k==2?'g2':'g1').insertAdjacentHTML('beforeend','<button class="p" data-j="'+j+'"><div class="im"><img loading="lazy" src="'+p.i[0]+'" alt="Camiseta '+p.c.toLowerCase()+' '+p.n+'"></div><h3>'+p.n+'</h3><small>'+p.c+' · Ver detalle</small></button>')});
+function show(n){var p=P[cur];pos=(n+p.i.length)%p.i.length;$('mi').src=p.i[pos];$('mi').alt=p.n;
+document.querySelectorAll('#th img').forEach(function(t,x){t.className=x==pos?'a':''});
+$('pv').style.display=$('nx').style.display=p.i.length>1?'block':'none'}
+function openM(j){cur=j;var p=P[j],pr='$'+String(p.p).replace(/\B(?=(\d{3})+(?!\d))/g,'.');
+$('mc').textContent=p.k==2?'Colección 02 · Stardust Effect':'Colección 01 · Arcanos Tarot';
+$('mn').textContent=p.n;$('md').textContent=p.c+' · '+p.d;$('mp').textContent=pr+' COP';
+$('mw').href='https://wa.me/573026472008?text='+encodeURIComponent('Hola Argosy, quiero la camiseta '+p.n+' ('+p.c.toLowerCase()+') de '+pr);
+$('th').innerHTML=p.i.length>1?p.i.map(function(s,x){return '<img src="'+s+'" data-x="'+x+'" alt="">'}).join(''):'';
+show(0);$('m').classList.add('on');document.body.style.overflow='hidden'}
+function closeM(){$('m').classList.remove('on');document.body.style.overflow=''}
+document.addEventListener('click',function(e){var t=e.target,b=t.closest('.p');
+if(b)openM(+b.dataset.j);else if(t.dataset.x)show(+t.dataset.x);
+else if(t.id=='x'||t.id=='m')closeM();
+else if(t.id=='pv')show(pos-1);else if(t.id=='nx')show(pos+1);});
+document.addEventListener('keydown',function(e){if(!$('m').classList.contains('on'))return;
+if(e.key=='Escape')closeM();if(e.key=='ArrowLeft')show(pos-1);if(e.key=='ArrowRight')show(pos+1)});
+var sx=0;$('mi').addEventListener('touchstart',function(e){sx=e.changedTouches[0].clientX},{passive:true});
+$('mi').addEventListener('touchend',function(e){var d=e.changedTouches[0].clientX-sx;if(Math.abs(d)>40)show(d<0?pos+1:pos-1)},{passive:true});
+var mn=$('menu');$('burger').onclick=function(){mn.classList.toggle('open')};mn.onclick=function(){mn.classList.remove('open')};
+$('copy').onclick=function(){var b=this;function ok(){b.textContent='¡Copiado!';setTimeout(function(){b.textContent='Copiar número'},1800)}
+if(navigator.clipboard){navigator.clipboard.writeText('3026472008').then(ok,ok)}else{ok()}};
+</script>
+</body>
+</html>
